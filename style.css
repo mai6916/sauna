@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+  color: #333;
+}
+
+/* ------------ Header ------------ */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+/* ------------ Main Visual ------------ */
+.main-visual {
+  height: 380px;
+  background-image: url("images/main.jpg"); /* ← ここを変更（サウナ画像） */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ------------ About ------------ */
+.section {
+  padding: 60px 40px;
+}
+
+.about-body {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.about-text p {
+  border-bottom: 1px solid #ddd;
+  width: 260px;
+  margin: 10px 0;
+}
+
+.about-image {
+  width: 260px;
+  height: 200px;
+  background: #eee2d0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ------------ Effects ------------ */
+.effects-list {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  background: #f2e8dc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+/* ------------ Voices ------------ */
+.voices-list {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.voice-box {
+  width: 180px;
+  height: 130px;
+  background: #eee2d0;
+  border-radius: 12px;
+}
