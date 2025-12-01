@@ -77,16 +77,60 @@ body {
   margin-bottom: 12px;
 }
 
-/* ------------ Voices ------------ */
-.voices-list {
-  display: flex;
-  gap: 40px;
-  margin-top: 40px;
+.icon {
+    width: 150px;     /* またはあなたのロゴサイズに合わせて変更 */
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;  /* これで画像が丸く切り抜かれる */
 }
 
-.voice-box {
-  width: 180px;
-  height: 130px;
-  background: #eee2d0;
-  border-radius: 12px;
+.icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 綺麗に丸くフィット */
+}
+.why-items {
+    display: flex;
+    justify-content: center;  /* 真ん中に寄せる */
+    gap: 40px;                /* アイコン同士の間隔 */
+}
+
+
+/* ------------ Voices ------------ */
+.voices-section {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.voice-icons {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.voice-item {
+  text-decoration: none;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.voice-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 20px;  /* 角丸（不要なら削除） */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.voice-item:hover img {
+  transform: scale(1.05);
+}
+
+.voice-item p {
+  margin-top: 10px;
+  font-size: 14px;
 }
